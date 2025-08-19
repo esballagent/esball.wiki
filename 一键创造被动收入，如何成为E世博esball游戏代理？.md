@@ -1,6 +1,5 @@
 首先你要先前往E世博Esball官网【[www.a661.cc](www.a661.cc)】
 ![E世博注册](https://ibb.co/bjJ1s328)
-
 ***
 
 于网站最下方点击【代理制度】
